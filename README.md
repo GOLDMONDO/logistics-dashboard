@@ -45,6 +45,7 @@ This project provides an interactive web-based dashboard for monitoring logistic
 
 ## Project Structure
 
+```
 logistics_dashboard/
 ├── assets/
 ├── data/
@@ -58,6 +59,7 @@ logistics_dashboard/
 ├── requirements.txt
 ├── README.md
 └── run.py
+```
 
 ## Dependencies
 
